@@ -1,0 +1,33 @@
+# Local WordPress configuration and secrets
+wp-config.php
+.env
+.env.*
+!.env.example
+
+# Dependencies and test output
+node_modules/
+test-results/
+playwright-report/
+qa/playwright-report/
+qa/**/*.png
+qa/diff/report.json
+
+# WordPress runtime/generated content
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/debug.log
+
+# Local backups, database dumps, and logs
+*.log
+*.sql
+*.sqlite
+*.zip
+*.tar
+*.tar.gz
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

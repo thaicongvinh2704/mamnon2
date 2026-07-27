@@ -1,0 +1,22 @@
+{
+  "name": "mamnon-meyeu-reconstruction",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint:php": "php tools/lint-theme.php",
+    "lint:js": "node --check wp-content/themes/mamnon-meyeu/assets/js/site.js",
+    "build": "npm run lint:php && npm run lint:js",
+    "test": "playwright test",
+    "qa:reference": "node tools/visual-regression.mjs reference",
+    "qa:local": "node tools/visual-regression.mjs local",
+    "qa:diff": "node tools/visual-regression.mjs diff",
+    "qa:visual": "npm run qa:reference && npm run qa:local && npm run qa:diff"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0"
+  }
+}
+
